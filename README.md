@@ -8,6 +8,8 @@ Run OCaml REPL on Mac
 rlwrap ocaml
 ```
 
+The REPL is also called _toplevel_.
+
 Links
 -----
 
