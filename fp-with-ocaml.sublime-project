@@ -11,7 +11,7 @@
         	"name": "OCaml Run",
         	"shell_cmd": "ocaml \"$file\"",
     		"file_patterns": ["*.ml"],
-    		"file_regex": "^(..[^:]*):([0-9]+):?([0-9]+)?:? (.*)$",
+    		"file_regex": "[ ]*File \"(...*?)\", line ([0-9]*), characters ([0-9]*)-[0-9]*:",
     		"working_dir": "$file_path",
         }
     ]
