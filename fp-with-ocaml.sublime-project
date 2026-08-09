@@ -5,6 +5,11 @@
 			"path": "."
 		}
 	],
+	"settings":
+    {
+        "tab_size": 2,
+        "tab_completion": false
+    },
 	"build_systems":
     [
         {
