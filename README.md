@@ -10,6 +10,14 @@ rlwrap ocaml
 
 The REPL is also called _toplevel_.
 
+Treat all warnings as errors in toplevel
+----------------------------------------
+
+```
+#warnings "+a";;
+#warn_error "+a";;
+```
+
 Links
 -----
 
