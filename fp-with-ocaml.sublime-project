@@ -8,7 +8,9 @@
 	"settings":
     {
         "tab_size": 2,
-        "tab_completion": false
+        "tab_completion": false,
+        // "font_face": "Menlo",
+        // "font_size": 15,
     },
 	"build_systems":
     [
