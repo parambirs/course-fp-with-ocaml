@@ -1,0 +1,4 @@
+(executable
+ (public_name dune-hello)
+ (name main)
+ (libraries dune_hello))
