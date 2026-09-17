@@ -1,0 +1,4 @@
+(executable
+ (public_name streak)
+ (name main)
+ (libraries streak))
