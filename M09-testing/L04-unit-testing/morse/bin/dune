@@ -1,0 +1,4 @@
+(executable
+ (public_name morse)
+ (name main)
+ (libraries morse))
