@@ -1,3 +1,8 @@
+(*
+To run:
+- change `name` to `main` in `bin/dune`
+- dune exec bin/main.exe 
+*)
 let () = 
   let input =
     match Array.to_list Sys.argv with

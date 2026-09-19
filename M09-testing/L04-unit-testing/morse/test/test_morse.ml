@@ -23,8 +23,18 @@ let tests =
                assert_equal ~printer:id s (Morse.decode (Morse.encode s)))
              "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789");
           ("unknown character" >:: fun _ ->
-           assert_raises (Invalid_argument "no Morse code for '?'")
+           assert_raises (Invalid_argument "No morse code for '?'")
              (fun () -> Morse.encode "?"));
   ]
 
 let () = run_test_tt_main tests
+
+(* 
+To run these tests:
+
+> dune runtest
+......                             
+Ran: 6 tests in: 0.11 seconds.
+OK
+
+*)

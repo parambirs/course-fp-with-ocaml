@@ -1,4 +1,4 @@
 (executable
  (public_name morse)
- (name main)
- (libraries morse))
+ (name test)
+ (libraries morse ounit2))
