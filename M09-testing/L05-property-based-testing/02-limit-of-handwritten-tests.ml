@@ -108,3 +108,11 @@ list QCheck stumbled on was almost certainly much longer, but after "66 shrink
 steps" it reported a two-element list, the smallest list that is not sorted. 
 That minimisation step is called _shrinking_.
 *)
+let test_all_sorted =
+  QCheck.Test.make ~name:"every list is already sorted"
+    ~count:1000
+    QCheck.(list int)
+    (fun xs -> xs = List.sort compare xs)
+
+let _ =
+  QCheck_runner.run_tests ~colors:false [ test_all_sorted ]
