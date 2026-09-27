@@ -30,3 +30,14 @@ Recommended books
 - https://cs3110.github.io/textbook/cover.html
 - https://dev.realworldocaml.org/
 - https://johnwhitington.net/ocamlfromtheverybeginning/
+
+Installing OxCaml
+-----------------
+
+```
+# Update to make sure you get the latest version of all packages
+opam update --all
+# This may take some time to install
+opam switch create 5.2.0+ox --repos ox=git+https://github.com/oxcaml/opam-repository.git,default
+eval $(opam env --switch 5.2.0+ox)
+```
