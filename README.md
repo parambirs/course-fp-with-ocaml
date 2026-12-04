@@ -18,11 +18,23 @@ Treat all warnings as errors in toplevel
 #warn_error "+a";;
 ```
 
-Links
------
+Attribution and license
+-----------------------
+
+These are my personal study notes and code for *Functional Programming with
+OCaml* (NPTEL, July 2026) by KC Sivaramakrishnan, IIT Madras.
 
 - Course website: https://onlinecourses.nptel.ac.in/e-learning/course/noc26_cs90
 - Course book: https://fplaunchpad.org/ocaml_nptel
+
+The original course material is licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+This repository contains adaptations of that material (notes, condensed
+text, and code examples that may have been modified), and is released under
+the same license. See [LICENSE](LICENSE). Non-commercial use only.
+
+I am not affiliated with the course authors, NPTEL, or IIT Madras. All credit
+for the course material goes to them; any errors are mine.
 
 Recommended books
 -----------------
